@@ -1,0 +1,20 @@
+# Install/uninstall snapshots: full registry and file listings that can contain
+# saved logins, server names and other personal data. Never commit these.
+snapshots/
+*.reg
+files.tsv
+
+# Logs written by the cleaner or by Communicator
+*.log
+Logs/
+
+# Local tooling
+.claude/
+*.tmp
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
